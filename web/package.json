@@ -28,7 +28,7 @@
     "zod": "^4.6.5"
   },
   "devDependencies": {
-    "@angular/build": "^21.2.24",
+    "@angular/build": "^22.3.1",
     "@angular/cli": "^21.2.24",
     "@angular/compiler-cli": "^21.2.0",
     "@eslint/js": "^10.0.1",
